@@ -331,6 +331,12 @@ export default function CounselorCheckout() {
             {isAnnual ? '/yr' : '/mo'}
           </span>
         </p>
+        {/* app#278 — this figure is computed from Stripe's price tiers and excludes tax.
+            We have no address at this point, so we cannot know the rate; Stripe collects
+            the address and shows the real total at checkout. */}
+        <p style={{ fontSize: '0.78rem', color: '#6b7280', marginTop: 4 }}>
+          Plus applicable sales tax
+        </p>
         {isAnnual && (
           <p style={{ fontSize: '0.78rem', color: '#16a34a', marginTop: 4 }}>
             Saves ${(calculateFromTiers(tiersMonthly, count) * 12 - total).toFixed(2)} vs. monthly

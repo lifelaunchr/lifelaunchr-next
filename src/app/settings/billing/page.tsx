@@ -241,6 +241,14 @@ export default function BillingPage() {
           />
         </div>
 
+        {/* app#278 — period_total comes from Stripe's price tiers, not the invoice, so it
+            excludes tax. Deliberate: v1.6.16 moved off invoice.amount_due because queued
+            prorations inflated the figure. Labelling it is cheaper than recomputing it. */}
+        <p style={{ fontSize: '0.78rem', color: '#6b7280', marginTop: 10 }}>
+          Totals exclude sales tax. Where tax applies, it is added at checkout and shown
+          separately on your invoice.
+        </p>
+
         {/* Over-limit warning */}
         {status && status.active_student_count > status.student_count && (
           <div style={{ marginTop: 16, background: '#fef2f2', border: '1px solid #fca5a5', borderRadius: 8, padding: '10px 14px', fontSize: '0.85rem', color: '#dc2626' }}>
@@ -296,14 +304,16 @@ export default function BillingPage() {
                   <><strong>${Math.abs(prorationPreview).toFixed(2)}</strong> credit applied, then </>
                 ) : null}
                 {newPeriodTotal != null ? <><strong>${newPeriodTotal.toFixed(2)}</strong>/year</> : 'your new annual total'}
-                {previewRenewalDate ? <> starting <strong>{formatDate(previewRenewalDate)}</strong></> : ''} and annually thereafter.
+                {previewRenewalDate ? <> starting <strong>{formatDate(previewRenewalDate)}</strong></> : ''} and annually thereafter,
+                plus applicable sales tax.
               </p>
             ) : (
               <p style={{ margin: 0 }}>
                 No charge today. Your new monthly total of{' '}
                 {newPeriodTotal != null ? <><strong>${newPeriodTotal.toFixed(2)}/mo</strong></> : 'the updated amount'}{' '}
                 will apply starting{' '}
-                {previewRenewalDate ? <strong>{formatDate(previewRenewalDate)}</strong> : 'your next billing date'}.
+                {previewRenewalDate ? <strong>{formatDate(previewRenewalDate)}</strong> : 'your next billing date'}, plus
+                applicable sales tax.
               </p>
             )}
           </div>
