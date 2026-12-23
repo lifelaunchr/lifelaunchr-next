@@ -40,12 +40,12 @@ export default function TermsPage() {
               you have read, understood, and agree to these Terms. If you do not agree, please do not use Soar.
             </p>
             <p className="mt-3">
-              <strong>LifeLaunchr coaching clients.</strong> If you are enrolled in a LifeLaunchr coaching program,
+              <strong>LifeLaunchr coaching clients.</strong>{' '}If you are enrolled in a LifeLaunchr coaching program,
               you have already accepted these Terms by reference through the LifeLaunchr Terms of Service. You do
               not need to separately agree.
             </p>
             <p className="mt-3">
-              <strong>Minor users.</strong> If you are under 18, your parent or legal guardian must review and
+              <strong>Minor users.</strong>{' '}If you are under 18, your parent or legal guardian must review and
               consent to these Terms on your behalf. By creating or authorizing a student account, the parent or
               guardian confirms they have read and agreed to these Terms.
             </p>
@@ -70,30 +70,30 @@ export default function TermsPage() {
             <h2 className="text-xl font-semibold text-gray-900 mb-3">3. Definitions</h2>
             <p>As used in these Terms:</p>
             <ul className="mt-3 space-y-2 list-none pl-0">
-              <li><strong>Tenant —</strong> An organization — such as an independent educational consulting (IEC) practice or institution — that has created an organizational Soar account and may have multiple counselors operating under it.</li>
-              <li><strong>Counselor —</strong> An individual who uses Soar to work with students, either as part of a Tenant or independently as a solo practitioner.</li>
-              <li><strong>Student —</strong> An individual student who accesses Soar through their own student account.</li>
-              <li><strong>Parent —</strong> A parent or legal guardian who accesses Soar through their own parent account, linked to a student&rsquo;s profile.</li>
-              <li><strong>User —</strong> Any individual with a Soar account, including Counselors, Students, and Parents.</li>
-              <li><strong>Account —</strong> The login credentials and profile associated with a User&rsquo;s access to Soar.</li>
+              <li><strong>Tenant —</strong>{' '}An organization — such as an independent educational consulting (IEC) practice or institution — that has created an organizational Soar account and may have multiple counselors operating under it.</li>
+              <li><strong>Counselor —</strong>{' '}An individual who uses Soar to work with students, either as part of a Tenant or independently as a solo practitioner.</li>
+              <li><strong>Student —</strong>{' '}An individual student who accesses Soar through their own student account.</li>
+              <li><strong>Parent —</strong>{' '}A parent or legal guardian who accesses Soar through their own parent account, linked to a student&rsquo;s profile.</li>
+              <li><strong>User —</strong>{' '}Any individual with a Soar account, including Counselors, Students, and Parents.</li>
+              <li><strong>Account —</strong>{' '}The login credentials and profile associated with a User&rsquo;s access to Soar.</li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">4. Eligibility and Account Creation</h2>
             <p>
-              <strong>Age.</strong> You must be at least 13 years old to create a Soar account. Students between
+              <strong>Age.</strong>{' '}You must be at least 13 years old to create a Soar account. Students between
               13 and 17 must have parental or guardian consent. We do not knowingly allow children under 13 to
               use Soar. If you are a Counselor connecting minor students with Soar, you are responsible for
               confirming that appropriate parental consent has been obtained.
             </p>
             <p className="mt-3">
-              <strong>Accurate information.</strong> You agree to provide accurate, current, and complete
+              <strong>Accurate information.</strong>{' '}You agree to provide accurate, current, and complete
               information when creating your account and to keep it up to date. Providing false information —
               including false academic records or profile data — violates these Terms.
             </p>
             <p className="mt-3">
-              <strong>Account security.</strong> You are responsible for the confidentiality of your login
+              <strong>Account security.</strong>{' '}You are responsible for the confidentiality of your login
               credentials and for all activity that occurs under your account. Notify us immediately at{' '}
               <a href="mailto:help@withsoar.ai" className="text-blue-600 hover:underline">
                 help@withsoar.ai
@@ -101,7 +101,7 @@ export default function TermsPage() {
               if you believe your account has been compromised.
             </p>
             <p className="mt-3">
-              <strong>One account per person.</strong> You may not create multiple accounts to circumvent usage
+              <strong>One account per person.</strong>{' '}You may not create multiple accounts to circumvent usage
               limits, plan restrictions, or account suspensions.
             </p>
           </section>
@@ -123,17 +123,17 @@ export default function TermsPage() {
               is and is not included. Your specific limits are displayed in your account settings.
             </p>
             <p className="mt-3">
-              <strong>Individual adjustments.</strong> LifeLaunchr may, by written mutual agreement with a
+              <strong>Individual adjustments.</strong>{' '}LifeLaunchr may, by written mutual agreement with a
               subscriber, adjust the limits or features of a plan on an individual basis. Any such adjustments
               take precedence over the standard plan terms.
             </p>
             <p className="mt-3">
-              <strong>Free tier.</strong> Soar offers a free tier for Counselors, Students, and Parents with
+              <strong>Free tier.</strong>{' '}Soar offers a free tier for Counselors, Students, and Parents with
               limited features and usage. Free tier access may be modified or discontinued with reasonable
               advance notice.
             </p>
             <p className="mt-3">
-              <strong>Billing and renewal.</strong> Paid subscriptions are billed monthly or annually depending
+              <strong>Billing and renewal.</strong>{' '}Paid subscriptions are billed monthly or annually depending
               on your selection at signup. Prices are as shown on the pricing page at the time of subscription.
               LifeLaunchr will provide at least 30 days&rsquo; notice before changing prices for existing
               subscribers. Paid subscriptions renew automatically at the end of each billing period unless
@@ -152,7 +152,7 @@ export default function TermsPage() {
               effect no earlier than the next renewal date following the notice period described below.
             </p>
             <p className="mt-3">
-              <strong>Sales or Use Tax.</strong> Fees do not include sales or use tax. Where tax applies, it is
+              <strong>Sales or Use Tax.</strong>{' '}Fees do not include sales or use tax. Where tax applies, it is
               calculated from your billing address, added at checkout or on your invoice, and shown separately.
               You agree to keep your billing address current.
             </p>
@@ -166,7 +166,7 @@ export default function TermsPage() {
               what it means for your use of the platform.
             </p>
             <p className="mt-3">
-              <strong>Your inputs are processed by Anthropic.</strong> When you interact with Soar, the
+              <strong>Your inputs are processed by Anthropic.</strong>{' '}When you interact with Soar, the
               information you enter — including questions, college preferences, academic profile details, and
               research queries — is transmitted to and processed by Anthropic&rsquo;s servers to generate
               Soar&rsquo;s responses. Anthropic handles your data in accordance with their privacy policy,
@@ -177,19 +177,19 @@ export default function TermsPage() {
               .
             </p>
             <p className="mt-3">
-              <strong>Soar&rsquo;s responses are AI-generated.</strong> Responses are produced by an AI model.
+              <strong>Soar&rsquo;s responses are AI-generated.</strong>{' '}Responses are produced by an AI model.
               They are not reviewed by a human counselor before being delivered to you. AI-generated outputs may
               be incomplete, inaccurate, biased, out of date, or inappropriate for a user&rsquo;s specific
               circumstances. Users are responsible for independently reviewing and verifying information before
               relying on it.
             </p>
             <p className="mt-3">
-              <strong>AI has limitations.</strong> See Section 13 for our full disclaimer regarding AI-generated
+              <strong>AI has limitations.</strong>{' '}See Section 13 for our full disclaimer regarding AI-generated
               content. In short: Soar&rsquo;s outputs may contain errors or outdated information, and important
               decisions should always be verified and discussed with a qualified counselor.
             </p>
             <p className="mt-3">
-              <strong>No misuse of the AI.</strong> You may not attempt to manipulate, override, or circumvent
+              <strong>No misuse of the AI.</strong>{' '}You may not attempt to manipulate, override, or circumvent
               Soar&rsquo;s AI systems — including by using prompts designed to bypass safety measures, generate
               prohibited content, or produce outputs outside Soar&rsquo;s intended college and career research
               purpose. Soar&rsquo;s acceptable use is further governed by Anthropic&rsquo;s usage policies,
@@ -221,7 +221,7 @@ export default function TermsPage() {
               necessary parent, guardian, student, or institutional permissions.
             </p>
             <p className="mt-3">
-              <strong>Academic integrity.</strong> Soar is a research, planning, and brainstorming tool. It is
+              <strong>Academic integrity.</strong>{' '}Soar is a research, planning, and brainstorming tool. It is
               not intended to generate college application essays, personal statements, supplemental essays, or
               other materials for submission by a student as the student&rsquo;s own original work. Users may
               not use Soar to create or submit AI-generated application materials in violation of a
@@ -241,13 +241,13 @@ export default function TermsPage() {
               Tenants and Counselors have additional responsibilities beyond those of individual users.
             </p>
             <p className="mt-3">
-              <strong>Tenants — responsibility for your organization.</strong> You are responsible for ensuring
+              <strong>Tenants — responsibility for your organization.</strong>{' '}You are responsible for ensuring
               all counselors operating under your account comply with these Terms; maintaining accurate records
               of authorized counselors; and promptly removing access for counselors who leave your organization
               or violate these Terms.
             </p>
             <p className="mt-3">
-              <strong>Counselors and Tenants — responsibility for students you work with.</strong> When you
+              <strong>Counselors and Tenants — responsibility for students you work with.</strong>{' '}When you
               connect students with Soar or enter student information into the Platform, you represent and
               warrant that you have all permissions and authority necessary to do so, including parent or
               guardian consent, where required. You are responsible for the accuracy of information you enter
@@ -256,7 +256,7 @@ export default function TermsPage() {
               access through your account or organization.
             </p>
             <p className="mt-3">
-              <strong>Professional judgment.</strong> Counselors represent that they will apply independent
+              <strong>Professional judgment.</strong>{' '}Counselors represent that they will apply independent
               professional judgment when presenting or acting on Soar&rsquo;s AI-generated outputs, and will
               not represent AI research as their own independent professional analysis.
             </p>
@@ -265,19 +265,19 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">9. Student and Parent Accounts</h2>
             <p>
-              <strong>Account types.</strong> Soar has separate account types for Counselors, Students, and
+              <strong>Account types.</strong>{' '}Soar has separate account types for Counselors, Students, and
               Parents. Each person accesses Soar through their own individual account and accepts these Terms
               directly at the time of registration. Counselor, Student, and Parent accounts are connected within
               the platform to enable collaboration — but each user is independently responsible for their own
               account and their own compliance with these Terms.
             </p>
             <p className="mt-3">
-              <strong>Parents.</strong> Parent accounts are linked to a student profile. Parents may view their
+              <strong>Parents.</strong>{' '}Parent accounts are linked to a student profile. Parents may view their
               student&rsquo;s Soar activity and interact with the platform on their student&rsquo;s behalf.
               Parents are responsible for supervising their student&rsquo;s use of Soar.
             </p>
             <p className="mt-3">
-              <strong>Multiple counselors.</strong> A student may be connected with more than one counselor.
+              <strong>Multiple counselors.</strong>{' '}A student may be connected with more than one counselor.
               Access to a student&rsquo;s profile and research history is governed by the permissions the
               student or parent has set.
             </p>
@@ -286,31 +286,31 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">10. Intellectual Property</h2>
             <p>
-              <strong>Soar&rsquo;s platform.</strong> Soar™ — including its design, features, research modules,
+              <strong>Soar&rsquo;s platform.</strong>{' '}Soar™ — including its design, features, research modules,
               college and scholarship data, and underlying technology — is owned by LifeLaunchr, Inc. These
               Terms do not grant you any ownership interest in Soar or its content.
             </p>
             <p className="mt-3">
-              <strong>Trademarks.</strong> &ldquo;LifeLaunchr™&rdquo; and &ldquo;Soar™&rdquo; are trademarks of
+              <strong>Trademarks.</strong>{' '}&ldquo;LifeLaunchr™&rdquo; and &ldquo;Soar™&rdquo; are trademarks of
               LifeLaunchr, Inc. These marks, along with any associated logos and brand elements, may not be used
               without the prior written permission of LifeLaunchr. Nothing in these Terms grants you any right
               to use LifeLaunchr&rsquo;s trademarks, trade names, or branding.
             </p>
             <p className="mt-3">
-              <strong>Your content.</strong> Information you enter into Soar — student profiles, college lists,
+              <strong>Your content.</strong>{' '}Information you enter into Soar — student profiles, college lists,
               notes, research queries — belongs to you. You grant LifeLaunchr a non-exclusive, worldwide,
               royalty-free license to use, reproduce, store, process, and display that content as reasonably
               necessary to operate, maintain, secure, and improve the platform and to deliver the service to
               you, and to comply with applicable legal obligations.
             </p>
             <p className="mt-3">
-              <strong>AI-generated outputs.</strong> Responses generated by Soar are produced on your behalf as
+              <strong>AI-generated outputs.</strong>{' '}Responses generated by Soar are produced on your behalf as
               a result of your inputs. You may use those outputs for personal, educational, or professional
               counseling purposes. You may not represent AI-generated outputs as your own independent
               professional research or analysis.
             </p>
             <p className="mt-3">
-              <strong>Feedback.</strong> If you submit suggestions or feedback about Soar, you grant LifeLaunchr
+              <strong>Feedback.</strong>{' '}If you submit suggestions or feedback about Soar, you grant LifeLaunchr
               a perpetual, irrevocable, royalty-free, worldwide license to use, reproduce, modify, incorporate,
               and otherwise exploit that feedback for any purpose, without compensation or attribution to you.
             </p>
@@ -338,7 +338,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">12. Data Portability and Account Closure</h2>
             <p>
-              <strong>Data export.</strong> School-tier subscribers have self-service data export available
+              <strong>Data export.</strong>{' '}School-tier subscribers have self-service data export available
               directly in their account settings. All other subscribers may request a full export of their
               account data at any time by contacting{' '}
               <a href="mailto:help@withsoar.ai" className="text-blue-600 hover:underline">
@@ -348,12 +348,12 @@ export default function TermsPage() {
               written request.
             </p>
             <p className="mt-3">
-              <strong>Cancellation.</strong> You may cancel your subscription at any time. Cancellation takes
+              <strong>Cancellation.</strong>{' '}You may cancel your subscription at any time. Cancellation takes
               effect at the end of your current billing period. After cancellation, your data is retained for
               the period specified in your plan&rsquo;s history retention setting, and then permanently deleted.
             </p>
             <p className="mt-3">
-              <strong>Account deletion.</strong> You may request deletion of your account and data at any time
+              <strong>Account deletion.</strong>{' '}You may request deletion of your account and data at any time
               by contacting us at{' '}
               <a href="mailto:help@withsoar.ai" className="text-blue-600 hover:underline">
                 help@withsoar.ai
@@ -402,10 +402,10 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">15. Term and Termination</h2>
             <p>
-              <strong>Term.</strong> These Terms remain in effect for as long as you have a Soar account.
+              <strong>Term.</strong>{' '}These Terms remain in effect for as long as you have a Soar account.
             </p>
             <p className="mt-3">
-              <strong>Termination by LifeLaunchr.</strong> We may suspend, restrict, or terminate your access to
+              <strong>Termination by LifeLaunchr.</strong>{' '}We may suspend, restrict, or terminate your access to
               Soar immediately, with or without prior notice where appropriate, if you violate these Terms,
               misuse the Platform, create risk or potential legal exposure for LifeLaunchr or other users, fail
               to pay applicable fees, if the Platform or relevant features are discontinued, or if required by
@@ -416,11 +416,11 @@ export default function TermsPage() {
               enforce these Terms, protect users, or comply with legal obligations.
             </p>
             <p className="mt-3">
-              <strong>Effect of termination.</strong> On termination, your right to access Soar ends
+              <strong>Effect of termination.</strong>{' '}On termination, your right to access Soar ends
               immediately. Your data will be retained and deleted per Section 12 and the Privacy Policy.
             </p>
             <p className="mt-3">
-              <strong>Survival.</strong> Sections 7, 10, 11, 12, 13, 14, 16, and 17 survive termination of these
+              <strong>Survival.</strong>{' '}Sections 7, 10, 11, 12, 13, 14, 16, and 17 survive termination of these
               Terms.
             </p>
           </section>
@@ -428,7 +428,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">16. Dispute Resolution and Governing Law</h2>
             <p>
-              <strong>Talk to us first.</strong> If you have a concern or dispute, please contact us at{' '}
+              <strong>Talk to us first.</strong>{' '}If you have a concern or dispute, please contact us at{' '}
               <a href="mailto:help@withsoar.ai" className="text-blue-600 hover:underline">
                 help@withsoar.ai
               </a>{' '}
@@ -436,13 +436,13 @@ export default function TermsPage() {
               notice; we&rsquo;ll make a good-faith effort to resolve it within 30 days.
             </p>
             <p className="mt-3">
-              <strong>Mediation.</strong> If the dispute isn&rsquo;t resolved informally, either party may
+              <strong>Mediation.</strong>{' '}If the dispute isn&rsquo;t resolved informally, either party may
               request non-binding mediation with a mutually agreed mediator before pursuing further action. The
               parties will share the mediator&rsquo;s fees equally unless otherwise required by applicable law
               or the mediator&rsquo;s rules.
             </p>
             <p className="mt-3">
-              <strong>Binding arbitration.</strong> Except for matters that may be brought in small claims
+              <strong>Binding arbitration.</strong>{' '}Except for matters that may be brought in small claims
               court, any dispute arising out of or relating to these Terms or LifeLaunchr&rsquo;s services that
               is not resolved through the steps above shall be resolved by final and binding arbitration
               administered by JAMS under its Streamlined Arbitration Rules, on an individual basis only. Each
@@ -455,7 +455,7 @@ export default function TermsPage() {
               relating to the enforceability of the class action waiver below.
             </p>
             <p className="mt-3">
-              <strong>Location; Format.</strong> Unless the parties agree otherwise, arbitration may be
+              <strong>Location; Format.</strong>{' '}Unless the parties agree otherwise, arbitration may be
               conducted by video conference, telephone, written submissions, or in person, as determined by the
               applicable rules or the arbitrator. If an in-person hearing is required, it shall take place in
               Sonoma County, California, unless applicable law or the applicable arbitration rules require
@@ -470,13 +470,13 @@ export default function TermsPage() {
               </span>
             </p>
             <p className="mt-3">
-              <strong>Small claims; Injunctive Relief.</strong> Either party may bring an individual action in
+              <strong>Small claims; Injunctive Relief.</strong>{' '}Either party may bring an individual action in
               small claims court for qualifying claims. Either party may also seek temporary, preliminary, or
               emergency injunctive relief in a court of competent jurisdiction where necessary to prevent
               irreparable harm.
             </p>
             <p className="mt-3">
-              <strong>Governing law.</strong> These Terms are governed by the laws of the State of California,
+              <strong>Governing law.</strong>{' '}These Terms are governed by the laws of the State of California,
               without regard to conflict-of-laws rules. For matters not subject to arbitration, you consent to
               the jurisdiction of the state and federal courts in the Northern District of California.
             </p>
@@ -485,32 +485,32 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">17. General Provisions</h2>
             <p>
-              <strong>Entire agreement.</strong> These Terms, together with the Soar Privacy Policy and (where
+              <strong>Entire agreement.</strong>{' '}These Terms, together with the Soar Privacy Policy and (where
               applicable) the LifeLaunchr Terms of Service, constitute the entire agreement between you and
               LifeLaunchr regarding Soar.
             </p>
             <p className="mt-3">
-              <strong>Severability.</strong> If any provision is found invalid or unenforceable, it will be
+              <strong>Severability.</strong>{' '}If any provision is found invalid or unenforceable, it will be
               modified to the minimum extent necessary to make it enforceable, or severed. The remaining
               provisions continue in full force.
             </p>
             <p className="mt-3">
-              <strong>No waiver.</strong> Our failure to enforce any provision at any time does not waive that
+              <strong>No waiver.</strong>{' '}Our failure to enforce any provision at any time does not waive that
               right.
             </p>
             <p className="mt-3">
-              <strong>Assignment.</strong> You may not assign these Terms without our consent. LifeLaunchr may
+              <strong>Assignment.</strong>{' '}You may not assign these Terms without our consent. LifeLaunchr may
               assign these Terms in connection with a merger, acquisition, or sale of assets.
             </p>
             <p className="mt-3">
-              <strong>Updates to these Terms.</strong> We may update these Terms from time to time. When we do,
+              <strong>Updates to these Terms.</strong>{' '}We may update these Terms from time to time. When we do,
               we&rsquo;ll post the updated version here with a revised effective date. For material changes, we
               will notify users by email and/or in-app notice at least 30 days before the change takes effect.
               Continued use of Soar after the effective date of an updated version constitutes acceptance of the
               revised Terms.
             </p>
             <p className="mt-3">
-              <strong>Schools and institutions.</strong> If you are a K–12 school, school district, or similar
+              <strong>Schools and institutions.</strong>{' '}If you are a K–12 school, school district, or similar
               institution considering Soar for student use, you must execute a signed Data Processing Agreement
               (DPA) with LifeLaunchr before activating any student accounts. The DPA will designate LifeLaunchr
               as a &ldquo;school official&rdquo; with a &ldquo;legitimate educational interest&rdquo; as
