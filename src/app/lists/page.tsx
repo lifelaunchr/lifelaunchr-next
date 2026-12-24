@@ -2739,17 +2739,16 @@ function EditDrawer({ entry, accountType, viewerIsStudent, canWrite, onClose, on
                 </div>
               )}
 
-              {!isCounselor && !!entry.coach_notes && (
-                <div style={fieldStyle}>
-                  <label style={labelStyle}>Coach Notes</label>
-                  <textarea
-                    ref={el => autoExpand(el)}
-                    readOnly
-                    value={entry.coach_notes}
-                    style={{ ...readonlyStyle, resize: 'none', overflow: 'hidden', minHeight: '90px' }}
-                  />
-                </div>
-              )}
+              {/* app#268 — there was a read-only "Coach Notes" block here that
+                  rendered entry.coach_notes to any non-counselor. The field is
+                  counseling-team-only: the counselor writes it under the label
+                  "internal — student cannot edit" with the placeholder "Internal
+                  notes for the counseling team…", and it was being shown to the
+                  student and the parent. The backend now withholds the column
+                  from a non-team viewer, so this block became dead anyway — but
+                  it is removed rather than left, because a frontend that renders
+                  a field it should never receive is how the leak returns the
+                  next time someone widens a SELECT. */}
 
               <div style={fieldStyle}>
                 <label style={labelStyle}>Parent Notes</label>
